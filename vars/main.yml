@@ -1,0 +1,7 @@
+---
+# vars file for roles/apache-deployment-role
+apache_document_root: /var/www/html
+apache_server_name: mywebsite.local
+allowed_ips:
+  - 192.168.1.100
+  - 192.168.1.101
